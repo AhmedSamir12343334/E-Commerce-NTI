@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyStore - Fashion E-commerce</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Montserrat&family=Open+Sans&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <div class="nav">
+            <!-- Logo -->
+            <div class="logo">
+                MyStore
+            </div>
+
+            <!-- Menu Links + Icons -->
+            <div class="menu">
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Categories</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>New Season Arrivals</h1>
+            <p>Discover the latest trends with up to 50% off</p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </section>
+    <!-- PRODUCT CARDS SECTION -->
+    <section class="products">
+        <div class="container">
+
+            <h2 class="section-title">Featured Products</h2>
+
+            <div class="cards">
+
+                <!-- Card 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=500" alt="Red Shoes">
+                    <h3>Summer Sneakers</h3>
+                    <p class="desc">Lightweight and breathable canvas sneakers perfect for daily wear.</p>
+                    <p class="price">$89.99</p>
+                    <a href="#" class="btn-small">Add to Cart</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=500" alt="Watch">
+                    <h3>Luxury Watch</h3>
+                    <p class="desc">Stainless steel chronograph with sapphire glass and leather strap.</p>
+                    <p class="price">$199.99</p>
+                    <a href="#" class="btn-small">Add to Cart</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=500" alt="Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p class="desc">Premium noise-cancelling headphones with 30-hour battery life.</p>
+                    <p class="price">$149.99</p>
+                    <a href="#" class="btn-small">Add to Cart</a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bGVhdGhlciUyMGJhZ3xlbnwwfHwwfHx8MA%3D%3D"
+                        alt="Leather Bag">
+                    <h3>Leather Bag</h3>
+                    <p class="desc">Genuine Italian leather crossbody bag with multiple compartments.</p>
+                    <p class="price">$129.99</p>
+                    <a href="#" class="btn-small">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SINGLE PRODUCT + REVIEW FORM SECTION -->
+    <section class="single-product">
+        <div class="container">
+            <div class="product-detail">
+
+                <!-- Left: Big Image -->
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bGVhdGhlciUyMGJhZ3xlbnwwfHwwfHx8MA%3D%3D"
+                        <!-- Big & working image -->
+                </div>
+
+                <!-- Right: Details + Form -->
+                <div class="product-info">
+                    <h2>Premium Leather Bag</h2>
+                    <p class="price-big">$129.99</p>
+
+                    <div class="description">
+                        <p>Crafted from 100% genuine Italian leather, this elegant crossbody bag combines style and
+                            functionality. Features multiple compartments, adjustable strap, gold-tone hardware, and a
+                            secure magnetic closure. Perfect for daily use or special occasions.</p>
+                        <ul>
+                            <li>100% Genuine Italian Leather</li>
+                            <li>Adjustable shoulder strap</li>
+                            <li>Gold hardware details</li>
+                            <li>Size: 28cm × 20cm × 10cm</li>
+                        </ul>
+                    </div>
+
+                    <!-- Review Form -->
+                    <div class="review-form">
+                        <h3>Leave a Review</h3>
+                        <form>
+                            <input type="text" placeholder="Your Name" required>
+                            <textarea placeholder="Write your review here..." rows="5" required></textarea>
+                            <button type="submit" class="btn">Submit Review</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+
+            <div class="footer-left">
+                <h3 class="logo-footer">MyStore</h3>
+                <p>Your favorite online store for fashion & accessories.<br>Quality products • Fast shipping • Great
+                    prices
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-envelope"></i> hello@mystore.com</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Street, New York</p>
+            </div>
+
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 MyStore. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

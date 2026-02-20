@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.menu a {
+    font-family: 'Montserrat', sans-serif;
+    color: #2c3e50;
+    text-decoration: none;
+    margin-left: 35px;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    color: #e74c3c;
+}
+
+.menu i {
+    font-size: 22px;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 650px;
+    background-image: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-top: 80px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 18px 50px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    border-radius: 50px;
+}
+
+.btn:hover {
+    background-color: #c0392b;
+}
+
+/* PRODUCT CARDS SECTION */
+.products {
+    padding: 80px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #2c3e50;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    margin: 15px 0;
+    color: #2c3e50;
+}
+
+.card .desc {
+    font-size: 15px;
+    color: #666;
+    margin: 10px 0 15px;
+    line-height: 1.5;
+}
+
+.price {
+    font-size: 24px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-small {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 50px;
+    font-size: 16px;
+}
+
+.btn-small:hover {
+    background-color: #e74c3c;
+}
+
+/* SINGLE PRODUCT+REVIEW FORM */
+.single-product {
+    padding: 100px 0;
+    background-color: #fff;
+}
+
+.product-detail {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.product-image img {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.product-info {
+    max-width: 500px;
+}
+
+.product-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.price-big {
+    font-size: 36px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.description {
+    margin-bottom: 30px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.description ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.description li {
+    margin: 8px 0;
+}
+
+.review-form h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.review-form input,
+.review-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    resize: none;
+}
+
+.review-form input:focus,
+.review-form textarea:focus {
+    outline: none;
+    border-color: #e74c3c;
+}
+
+.review-form button {
+    background-color: #e74c3c;
+    color: white;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.review-form button:hover {
+    background-color: #c0392b;
+}
+
+/* FOOTER */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding-top: 80px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.footer-left,
+.footer-links,
+.footer-contact,
+.footer-social {
+    min-width: 200px;
+}
+
+.logo-footer {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.footer-left p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #bdc3c7;
+}
+
+h4 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-links a,
+.footer-contact p {
+    display: block;
+    color: #bdc3c7;
+    text-decoration: none;
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.footer-links a:hover {
+    color: #e74c3c;
+}
+
+.footer-contact i {
+    margin-right: 10px;
+    color: #e74c3c;
+}
+
+.footer-social a {
+    font-size: 22px;
+    margin-right: 15px;
+    color: #bdc3c7;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #e74c3c;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 25px 0;
+    background-color: #1a252f;
+    font-size: 14px;
+    color: #95a5a6;
+}
